@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-053909-7EF4-RankOneCriterionForTheProductForm",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "With $f^j_k=(1-\\delta_{jk})/3$, say $p$ has the product form for $\\sigma\\in S_4$ if $p=ab\\,f^{\\sigma(0)}+a(1-b)f^{\\sigma(1)}+(1-a)b\\,f^{\\sigma(2)}+(1-a)(1-b)f^{\\sigma(3)}$ for some $a,b\\in[0,1]$. Suppose $0\\le p_k\\le1/3$ for all $k$ and $\\sum_kp_k=1$, and put $q_k=1-3p_k$. Then for each fixed $\\sigma$, the product form holds if and only if $\\det\\begin{pmatrix}q_{\\sigma(0)}&q_{\\sigma(1)}\\\\q_{\\sigma(2)}&q_{\\sigma(3)}\\end{pmatrix}=0$. Consequently, some $\\sigma$ gives the product form if and only if at least one of $q_0q_1-q_2q_3$, $q_0q_2-q_1q_3$, $q_0q_3-q_1q_2$ is zero.",
+          "title": "Rank-one criterion for the product form",
+          "value": "It turns the conjectured product structure into an exact algebraic test on the barycentric weights, which makes counterexamples easy to check and gives distance bounds.\n\nThe barycentric weights of the probability vector with respect to the four vertex vectors, each with a zero in one coordinate and one third in the others, are unique, since the vector is the combination of the vertices with these weights and the weights sum to one. The product form says that the two-by-two array of weights, arranged in the order given by the permutation, equals the outer product of a row and column probability vector with two entries each. Such an array exists exactly when its determinant vanishes, a row/column-sum argument that also covers zero rows and columns."
+        },
+        "zh": {
+          "statement": "设 $f^j_k=(1-\\delta_{jk})/3$。对 $\\sigma\\in S_4$,称 $p$ 具有乘积形式,若存在 $a,b\\in[0,1]$ 使 $p=ab\\,f^{\\sigma(0)}+a(1-b)f^{\\sigma(1)}+(1-a)b\\,f^{\\sigma(2)}+(1-a)(1-b)f^{\\sigma(3)}$。设对所有 $k$ 有 $0\\le p_k\\le1/3$ 且 $\\sum_kp_k=1$,令 $q_k=1-3p_k$。则对每个固定的 $\\sigma$,乘积形式成立当且仅当 $\\det\\begin{pmatrix}q_{\\sigma(0)}&q_{\\sigma(1)}\\\\q_{\\sigma(2)}&q_{\\sigma(3)}\\end{pmatrix}=0$。因此,存在某个 $\\sigma$ 使乘积形式成立当且仅当 $q_0q_1-q_2q_3$、$q_0q_2-q_1q_3$、$q_0q_3-q_1q_2$ 中至少有一个为零。",
+          "title": "乘积形式的秩一判据",
+          "value": "它把猜想的乘积结构转化为关于重心权重的精确代数检验,使反例易于验证,并可得到距离下界。\n\n该概率向量关于四个顶点向量(每个在一个坐标上为零、其余坐标为三分之一)的重心权重是唯一的,因为该向量等于这些顶点以这些权重所作的组合,且权重之和为一。乘积形式意味着按置换给定的顺序排成的二乘二权重数组,等于一个行概率向量与一个列概率向量(各含两个分量)的外积。这样的数组存在当且仅当其行列式为零,该行列和论证也涵盖了零行和零列的情形。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 157–166, 47–49",
+        "path": "README.md",
+        "prior_credit": "Haobo Ma and Wenlin Zhang (this note); the product form is Eq. (30) of Korzekwa, Czachórski, Puchała and Życzkowski (2019).",
+        "revision": "52adda95ff169182ad44a009a0a12c1ca218f055",
+        "sha256": "e9dc127f5bd0bc93537071d5825f645dd63589baa89994ee4e75e56a74f83d08"
+      },
+      "state": "preparing",
+      "target_digest": "83fce9d1c8a1cc376fbce9b7ad4f866ce298bffc6f9e3dd4cc194937141c4d09"
+    }
+  }
 }
